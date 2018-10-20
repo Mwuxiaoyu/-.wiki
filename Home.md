@@ -111,3 +111,9 @@ AP对客户端的连接请求(Association)予以了回应(包括SSID、性能、
 ### 8. 客户端向AP请求断开连接(Disassociation)
 当我们点击"断开连接"的时候，网卡会向AP发送一个断开连接的管理数据帧，请求进行断开连接    
 由此，我们可以发现，基于对数据帧格式的了解，黑客可以发起一些针对协议的攻击  
+
+## 802.11协议数据帧格式  
+数据帧：STA和AP之间传输数据   
+管理帧：Probe帧、Authentication帧、Association帧、Beacon帧、Disassociation帧、Deauthentication帧等   
+控制帧：确认、重传机制，即每一个数据都必须确认ACK，如果未收到ACK，发送方重新发送   
+[参考的802.11帧](https://blog.csdn.net/u012503786/article/details/78783874)
