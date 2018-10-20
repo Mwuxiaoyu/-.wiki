@@ -1,5 +1,7 @@
 ## 参考标准  
-[资料链接](https://blog.csdn.net/zqixiao_09/article/category/6174621)
+[一. WiFi详细介绍资料链接](https://blog.csdn.net/zqixiao_09/article/category/6174621)    
+[二. 无线客户端接入WLAN方式](https://blog.csdn.net/allenguo123/article/details/41077377)  
+
 ## Wi-Fi是无线局域网（WLAN）的一种传输技术，基于国际电工电子工程学会（IEEE）为无线局域网络制定的标准：802.11协议。
 IEEE 802.11协议有多个修订版本的标准，常见的是a、b、g、n、ac等几个标准：  
 IEEE 802.11a，1999年发布，传输速率54Mbit/s，工作在5GHz频段；  
